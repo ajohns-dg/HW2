@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Join a social network</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <h1>Join a social network</h1>
+   
+  <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
+    <p>
+      <label for="name">Full Name:</label>
+      <input type="text" name="name" id="name">
+    </p>
+    
+    <p>
+    <label for="email">Email address:</label>
+    <input type="text" name="email" id="email">
+    </p>
+
+    <p>
+    <label for="about" textarea rowspan="3" colspan="50">About you:</label>
+    <input type="text" name="about" id="about">
+    </p>
+
+    <p>
+    <label for="photo">Photo:</label>
+    <input type="file" name="picture" id="picture">
+    </p
+    
+    <input type="submit">
+  
+  </form>
+   
+</body>
+
+</html>
